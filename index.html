@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Train Ticket Booking</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 16px; max-width: 900px; }
+    input, select, button { padding: 8px; margin: 4px 0; }
+    .train { border: 1px solid #ddd; padding: 8px; margin-bottom: 8px; }
+    .class { margin-left: 12px; padding: 6px; border: 1px dashed #ccc; }
+    .success { color: green; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h2>Train Ticket Booking</h2>
+
+  <section>
+    <h3>Search Trains</h3>
+    <label>From: <input id="from" value="Mumbai"></label>
+    <label>To: <input id="to" value="Pune"></label>
+    <label>Date: <input id="date" type="date"></label>
+    <button id="searchBtn">Search</button>
+    <div id="searchResult"></div>
+  </section>
+
+  <section id="bookingSection" style="display:none;">
+    <h3>Booking</h3>
+    <div id="selectedTrain"></div>
+    <div>
+      <h4>Passengers</h4>
+      <div id="passengers"></div>
+      <button id="addPassenger">Add Passenger</button>
+      <div style="margin-top:8px;">
+        <button id="proceedBook">Proceed to Book (simulate payment)</button>
+      </div>
+    </div>
+    <div id="bookingMessage"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
